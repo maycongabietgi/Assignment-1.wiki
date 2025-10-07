@@ -1,5 +1,4 @@
-**### Welcome to the Assignment-1 wiki!**
-Chào mừng đến với Wiki chính thức của dự án UsedMate – ứng dụng buôn bán và trao đổi đồ cũ dành riêng cho sinh viên làng Đại học.
+Chào mừng đến với Wiki chính thức của dự án ReuseUni– ứng dụng buôn bán và trao đổi đồ cũ dành riêng cho sinh viên làng Đại học.
 Wiki này được xây dựng nhằm lưu trữ toàn bộ thông tin, nghiên cứu và kế hoạch phát triển trong suốt quá trình làm dự án Mobile App Development.
 
 ### Giới thiệu tổng quan dự án
