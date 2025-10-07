@@ -1,5 +1,5 @@
 # Chào mừng đến với Wiki chính thức của dự án ReuseUni– ứng dụng buôn bán và trao đổi đồ cũ dành riêng cho sinh viên làng Đại học.
-## Wiki này được xây dựng nhằm lưu trữ toàn bộ thông tin, nghiên cứu và kế hoạch phát triển trong suốt quá trình làm dự án Mobile App Development.
+Wiki này được xây dựng nhằm lưu trữ toàn bộ thông tin, nghiên cứu và kế hoạch phát triển trong suốt quá trình làm dự án Mobile App Development.
 
 # ReuseUni — Wiki dự án
 
