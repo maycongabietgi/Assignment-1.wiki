@@ -25,14 +25,14 @@ Mục tiêu của ReuseUni là giúp sinh viên tiết kiệm chi phí, tái s�
 Các nền tảng hiện nay đều hướng đến **thị trường toàn quốc**, thiếu môi trường riêng cho **sinh viên trong khu vực Làng Đại học – KTX ĐHQG TP.HCM**.  
 Giao dịch giữa sinh viên qua mạng xã hội **thiếu an toàn** và **khó quản lý**.
 
-### 🎯 ReuseUni sẽ giải quyết vấn đề này bằng cách:
+###  ReuseUni sẽ giải quyết vấn đề này bằng cách:
 
 - **Chỉ cho phép giao dịch nội bộ** trong khu vực KTX và Đại học Quốc gia.  
 - **Tích hợp xác minh sinh viên** qua email sinh viên.  
 - **Cho phép trao đổi trực tiếp – nhanh – không phí vận chuyển.**  
 - **Xây dựng một cộng đồng sinh viên tin cậy**, khuyến khích tái sử dụng và sống xanh.
 
-## 🧩 Business Canvas Model — ReuseUni
+##  Business Canvas Model — ReuseUni
 
 | **PROBLEM** | **SOLUTION** | **VALUE** |
 |--------------|--------------|------------|
