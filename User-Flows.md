@@ -1,5 +1,5 @@
 
-## Xác thực bằng tài khoản **edu.vn**  
+## 1) Xác thực bằng tài khoản **edu.vn**  
 
 ### Mục đích  
 Cho phép sinh viên đăng ký/đăng nhập nhanh bằng email trường (`@*.edu.vn`) để đảm bảo là sinh viên làng đại học.
@@ -24,7 +24,7 @@ Cho phép sinh viên đăng ký/đăng nhập nhanh bằng email trường (`@*.
 ---
 
 
-## Đăng bài & Quản lý sản phẩm   
+## 2) Đăng bài & Quản lý sản phẩm   
 
 
 ### Mục đích   
@@ -55,7 +55,7 @@ Cho phép người dùng đăng món đồ **tặng hoặc bán**, quản lý b�
 
 ---
 
-## Tìm kiếm & Lọc sản phẩm   
+## 3) Tìm kiếm & Lọc sản phẩm   
 
 
 ### Mục đích   
