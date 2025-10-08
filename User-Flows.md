@@ -2,8 +2,8 @@
 ## Xác thực bằng tài khoản **edu.vn**  
 
 ### Mục đích  
-Cho phép sinh viên đăng ký/đăng nhập nhanh bằng email trường (`@*.edu.vn`) để đảm bảo danh tính và giới hạn cộng đồng.
-<img width="1435/4" height="2675/4" alt="Đăng nhập, đăng ký" src="https://github.com/user-attachments/assets/9723d7b8-5b34-4f38-9e38-4821f07fffae" />
+Cho phép sinh viên đăng ký/đăng nhập nhanh bằng email trường (`@*.edu.vn`) để đảm bảo là sinh viên làng đại học.
+<img width="1435/5" height="2675/5" alt="Đăng nhập, đăng ký" src="https://github.com/user-attachments/assets/9723d7b8-5b34-4f38-9e38-4821f07fffae" />
 
 ---
 
@@ -17,7 +17,7 @@ Cho phép sinh viên đăng ký/đăng nhập nhanh bằng email trường (`@*.
    - Nếu **hợp lệ** → gửi **mã OTP** đến email (hoặc chuyển sang quy trình OAuth redirect).  
 5. **Người dùng nhập mã OTP trong app** → nhấn **Xác thực**.  
 6. **Backend xác thực OTP**:
-   - Nếu **đúng** → tạo tài khoản (nếu chưa có), khởi tạo profile (tên từ email hoặc yêu cầu nhập thêm), đăng nhập → chuyển đến **màn hình chính / on-boarding**.
+   - Nếu **đúng** → tạo tài khoản, khởi tạo profile , đăng nhập → chuyển đến **màn hình chính*.
    - Nếu **sai hoặc hết hạn** → hiển thị lỗi, cho phép gửi lại mã (có **throttle giới hạn**).  
 7. **Trường hợp OAuth thành công** → nhận thông tin từ IdP, tạo account nếu cần, đăng nhập → chuyển sang **on-boarding**.
 
@@ -29,7 +29,7 @@ Cho phép sinh viên đăng ký/đăng nhập nhanh bằng email trường (`@*.
 
 ### Mục đích   
 Cho phép người dùng đăng món đồ **tặng hoặc bán**, quản lý bài viết (**chỉnh sửa, xóa, đánh dấu đã trao**), và theo dõi trạng thái.
-<img width="1242/4" height="2024/4" alt="Đăng bài" src="https://github.com/user-attachments/assets/62201d86-77a8-461a-800b-b7eb81005283" />
+<img width="1242/5" height="2024/5" alt="Đăng bài" src="https://github.com/user-attachments/assets/62201d86-77a8-461a-800b-b7eb81005283" />
 
 ---
 
