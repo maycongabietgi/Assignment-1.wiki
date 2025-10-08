@@ -60,7 +60,7 @@ Cho phép người dùng đăng món đồ **tặng hoặc bán**, quản lý b�
 
 ### Mục đích   
 Giúp người dùng dễ dàng tìm món đồ theo **tên**, **danh mục**, hoặc **khu vực**, tăng khả năng tiếp cận tới món đồ cần. 
-<img width="900" height="122" alt="search" src="https://github.com/user-attachments/assets/403435b4-de87-4f9c-9025-ccbdda0ee5ee" />
+<img width="900" height="100" alt="search" src="https://github.com/user-attachments/assets/403435b4-de87-4f9c-9025-ccbdda0ee5ee" />
 
 ---
 
