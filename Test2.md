@@ -1,12 +1,12 @@
-# 🛠️ Chào mừng đến với Wiki dự án “Student Exchange Hub”
+# Chào mừng đến với Wiki dự án “ReuseUni”
 
-Wiki này chứa toàn bộ thông tin quan trọng về dự án di động **Student Exchange Hub** – một ứng dụng giúp sinh viên trao đổi, tặng hoặc bán lại đồ cũ một cách dễ dàng trong cộng đồng sinh viên của trường.
+Wiki này chứa toàn bộ thông tin quan trọng về dự án mobile app **ReuseUni** – một ứng dụng giúp sinh viên trao đổi, tặng hoặc bán lại đồ cũ một cách dễ dàng trong cộng đồng sinh viên của trường.
 
 Dự án được phát triển theo mô hình **Scrum**, quản lý công việc bằng **GitHub Projects**, và toàn bộ nội dung được tổ chức tại đây để đảm bảo tính minh bạch và dễ theo dõi.
 
 ---
 
-## 📘 Mục lục
+## Mục lục
 
 1. [Giới thiệu dự án (Project Overview)](./Project-Overview)
 2. [Nghiên cứu thị trường (Market Research)](./Market-Research)
@@ -17,13 +17,13 @@ Dự án được phát triển theo mô hình **Scrum**, quản lý công việ
 
 ---
 
-## 💡 Giới thiệu ngắn gọn
+## Giới thiệu ngắn gọn
 
-**Tên dự án:** Student Exchange Hub  
+**Tên dự án:** ReuseUni  
 **Khẩu hiệu (Slogan):** *"Reuse. Connect. Sustain."*  
 
 **Mô tả:**  
-Student Exchange Hub là ứng dụng di động hướng đến việc xây dựng cộng đồng sinh viên bền vững thông qua việc **trao đổi, cho tặng, hoặc mua bán đồ cũ** trong cùng trường đại học.  
+ReuseUni là ứng dụng di động hướng đến việc xây dựng cộng đồng sinh viên bền vững thông qua việc **trao đổi, cho tặng, hoặc mua bán đồ cũ** trong cùng trường đại học.  
 Ứng dụng sử dụng **xác thực qua email edu.vn** để đảm bảo tính xác thực của người dùng và sự an toàn trong giao dịch.
 
 **Mục tiêu chính:**
@@ -33,20 +33,20 @@ Student Exchange Hub là ứng dụng di động hướng đến việc xây d�
 
 ---
 
-## 👥 Thành viên nhóm
+## Thành viên nhóm
 
 | Họ và Tên | Vai trò | Tài khoản GitHub |
 |------------|-----------|------------------|
-| Nguyễn An Khương | Trưởng nhóm | [@ankhuong](https://github.com/ankhuong) |
-| Phạm Trí | Lập trình viên | [@tripham](https://github.com/tripham) |
-| Lê Minh Anh | Thiết kế UI/UX | [@minhanh](https://github.com/minhanh) |
-| Trần Gia Huy | Kiểm thử | [@giahuy](https://github.com/giahuy) |
+| Phạm Gia Trí | Trưởng nhóm | [@tripham]() |
+| Trần Quang Huy | Thành viên | [@huytran](https://github.com/tripham) |
+| Lê Tuấn Anh | Thành viên | [@anhtuan](https://github.com/minhanh) |
+| Trịnh Thị Anh Thư | Thành viên | [@thutrinh](https://github.com/giahuy) |
 
 > Nhóm làm việc theo quy trình Scrum với các sprint hàng tuần, review định kỳ, và cập nhật tiến độ thông qua GitHub Projects.
 
 ---
 
-## 🧭 Quản lý dự án
+## Quản lý dự án
 
 - **Phương pháp:** Scrum  
 - **Công cụ:** GitHub Projects (chế độ Table hoặc Board view)  
@@ -60,5 +60,4 @@ Mỗi nhiệm vụ (task) được gắn với milestone tương ứng và chỉ
 
 ---
 
-## 🧱 Cấu trúc Repository
 
