@@ -4,7 +4,7 @@
 
 ### Mục đích  
 Cho phép sinh viên đăng ký/đăng nhập nhanh bằng email trường (`@*.edu.vn`) để đảm bảo danh tính và giới hạn cộng đồng.
-<img width="1435" height="2675" alt="Đăng nhập, đăng ký" src="https://github.com/user-attachments/assets/9723d7b8-5b34-4f38-9e38-4821f07fffae" />
+<img width="1435/4" height="2675/4" alt="Đăng nhập, đăng ký" src="https://github.com/user-attachments/assets/9723d7b8-5b34-4f38-9e38-4821f07fffae" />
 
 ---
 
@@ -30,7 +30,7 @@ Cho phép sinh viên đăng ký/đăng nhập nhanh bằng email trường (`@*.
 
 ### Mục đích   
 Cho phép người dùng đăng món đồ **tặng hoặc bán**, quản lý bài viết (**chỉnh sửa, xóa, đánh dấu đã trao**), và theo dõi trạng thái.
-<img width="1242" height="2024" alt="Đăng bài" src="https://github.com/user-attachments/assets/62201d86-77a8-461a-800b-b7eb81005283" />
+<img width="1242/4" height="2024/4" alt="Đăng bài" src="https://github.com/user-attachments/assets/62201d86-77a8-461a-800b-b7eb81005283" />
 
 ---
 
