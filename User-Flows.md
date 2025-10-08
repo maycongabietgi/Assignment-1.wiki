@@ -1,6 +1,5 @@
-#Users Flow
 
-##Xác thực bằng tài khoản **edu.vn**  
+## Xác thực bằng tài khoản **edu.vn**  
 
 ### Mục đích  
 Cho phép sinh viên đăng ký/đăng nhập nhanh bằng email trường (`@*.edu.vn`) để đảm bảo danh tính và giới hạn cộng đồng.
