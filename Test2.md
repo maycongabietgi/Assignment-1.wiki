@@ -20,7 +20,7 @@ Dự án được phát triển theo mô hình **Scrum**, quản lý công việ
 ## Giới thiệu ngắn gọn
 
 **Tên dự án:** ReuseUni  
-**Khẩu hiệu (Slogan):** *"Reuse. Connect. Sustain."*  
+**Khẩu hiệu (Slogan):** *"Cũ người – Mới ta, kết nối sinh viên làng Đại học."*  
 
 **Mô tả:**  
 ReuseUni là ứng dụng di động hướng đến việc xây dựng cộng đồng sinh viên bền vững thông qua việc **trao đổi, cho tặng, hoặc mua bán đồ cũ** trong cùng trường đại học.  
