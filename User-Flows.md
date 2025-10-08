@@ -1,44 +1,57 @@
-# User flows
+#Users Flow
 
-## 1. Xác thực bằng tài khoản `edu.vn`
+##Xác thực bằng tài khoản **edu.vn**  
 
-**Mục đích:** cho phép sinh viên đăng ký/đăng nhập nhanh bằng email trường để đảm bảo danh tính và giới hạn cộng đồng.
+### Mục đích  
+Cho phép sinh viên đăng ký/đăng nhập nhanh bằng email trường (`@*.edu.vn`) để đảm bảo danh tính và giới hạn cộng đồng.
+<img width="1435" height="2675" alt="Đăng nhập, đăng ký" src="https://github.com/user-attachments/assets/9723d7b8-5b34-4f38-9e38-4821f07fffae" />
 
-**Các bước chính:**
+---
 
-1. Người dùng mở app -> chọn **Đăng nhập bằng email trường**.
-2. App hiển thị input email `*.edu.vn` hoặc nút OAuth (nếu trường hỗ trợ SSO).
-3. Người dùng nhập email và nhấn **Gửi mã** (hoặc chọn OAuth).
-4. Backend kiểm tra domain `@*.edu.vn`. Nếu không hợp lệ -> trả lỗi `400` với message: "Vui lòng dùng email edu.vn".
-5. Nếu hợp lệ -> gửi mã OTP tới email (hoặc redirect OAuth tới IdP).
-6. Người dùng nhập mã OTP -> gửi `POST /auth/edu/verify-otp`.
-7. Backend xác thực OTP:
+### Luồng người dùng (Step-by-step)
 
-   * Nếu đúng: tạo account (nếu chưa có), khởi tạo profile (lấy name từ email hoặc yêu cầu bổ sung), trả `200` với token (JWT/session). Redirect tới on-boarding.
-   * Nếu sai/hết hạn: trả lỗi `401` hoặc `410`; client hiển thị lỗi, cho phép gửi lại mã (có throttle, ví dụ 1 lần/60s, max 5 lần/24h).
-8. OAuth thành công: nhận thông tin từ IdP, tạo account nếu cần, trả token và chuyển về on-boarding.
+1. **Người dùng mở app** → chọn **"Đăng nhập bằng email trường"**.  
+2. **App hiển thị form** nhập email `@edu.vn` hoặc nút **OAuth** nếu trường hỗ trợ (ví dụ: *Login via Uni SSO*).  
+3. **Người dùng nhập email.edu.vn** và nhấn **Gửi mã** (hoặc chọn OAuth).  
+4. **Backend kiểm tra domain**:
+   - Nếu **không hợp lệ** → hiển thị lỗi: `"Vui lòng dùng email edu.vn"`.
+   - Nếu **hợp lệ** → gửi **mã OTP** đến email (hoặc chuyển sang quy trình OAuth redirect).  
+5. **Người dùng nhập mã OTP trong app** → nhấn **Xác thực**.  
+6. **Backend xác thực OTP**:
+   - Nếu **đúng** → tạo tài khoản (nếu chưa có), khởi tạo profile (tên từ email hoặc yêu cầu nhập thêm), đăng nhập → chuyển đến **màn hình chính / on-boarding**.
+   - Nếu **sai hoặc hết hạn** → hiển thị lỗi, cho phép gửi lại mã (có **throttle giới hạn**).  
+7. **Trường hợp OAuth thành công** → nhận thông tin từ IdP, tạo account nếu cần, đăng nhập → chuyển sang **on-boarding**.
 
-
-## 2. Đăng bài & Quản lý sản phẩm
-
-**Mục đích:** cho phép người dùng đăng món đồ để tặng hoặc bán, quản lý bài viết, và theo dõi trạng thái.
-
-**Các bước chính:**
-
-1. Người dùng đã đăng nhập -> nhấn nút **Đăng bài** (hoặc `+`).
-2. Form đăng bài gồm: `title`, `description`, `category`, `condition` (new/good/used), `images` (>=1, <=8), `price` (nếu bán), `type` (give/sell), `area`, `contact_visibility`.
-3. Người dùng điền -> nhấn **Đăng**.
-4. Client gửi `POST /posts` -> backend validate:
-
-   * `title`, `description`, `images` required.
-   * Nếu `type == sell` -> `price` must be > 0.
-   * `images` count: 1..8, mỗi ảnh <= X MB, mime-type allowed.
-5. Nếu validation fail -> trả `422` với field errors.
-6. Nếu pass -> backend lưu ảnh lên storage (S3 / object-store), lưu record `posts`, trả `201` với detail -> redirect tới trang chi tiết bài.
-7. Chi tiết bài: cho phép `Edit`, `Delete`, `Mark as Given`, `Share`, `Toggle Visible`.
-
-   * `Edit`: GET prefilled form -> PUT `/posts/:id` -> validate -> update.
-   * `Delete`: xác nhận -> soft-delete (set `deleted_at`) hoặc hard-delete theo config.
-   * `Mark as Given`: set status = `given` -> remove khỏi feed mặc định.
+---
 
 
+## Đăng bài & Quản lý sản phẩm   
+
+
+### Mục đích   
+Cho phép người dùng đăng món đồ **tặng hoặc bán**, quản lý bài viết (**chỉnh sửa, xóa, đánh dấu đã trao**), và theo dõi trạng thái.
+<img width="1242" height="2024" alt="Đăng bài" src="https://github.com/user-attachments/assets/62201d86-77a8-461a-800b-b7eb81005283" />
+
+---
+
+### Luồng người dùng (Step-by-step) 
+
+1. **Người dùng đã đăng nhập** → vào màn **Đăng bài** hoặc nhấn nút **“+ (Create)”**.  
+2. **Form đăng bài** bao gồm:
+   - Tiêu đề  
+   - Mô tả  
+   - Danh mục  
+   - Tình trạng: *Mới / Khá / Đã qua sử dụng*  
+   - Hình ảnh: ≥1, tối đa 8 ảnh  
+   - Giá (chỉ khi bán)  
+   - Loại: *Tặng / Bán*  
+   - Khu vực: *Ký túc xá / Khu A / …*  
+   - Liên hệ hiển thị: *Ẩn / Hiện*  
+3. **Người dùng điền thông tin** → nhấn **Đăng**.  
+4. **Client gửi request lên Backend**, Backend thực hiện **validation**:
+   - Bắt buộc: Tiêu đề, Mô tả, Ít nhất 1 ảnh.  
+   - Nếu là loại “Bán” → kiểm tra giá hợp lệ.  
+5. **Nếu validation thất bại** → trả lỗi, client hiển thị thông báo và highlight field.  
+6. **Nếu hợp lệ** → tạo bài đăng, lưu ảnh lên storage → trả về **success** → redirect đến **Chi tiết bài**.
+
+---
