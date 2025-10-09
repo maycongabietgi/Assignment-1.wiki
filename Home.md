@@ -48,7 +48,7 @@ ReuseUni là ứng dụng di động hướng đến việc xây dựng cộng �
 ## Quản lý dự án
 
 - **Phương pháp:** Scrum  
-- **Công cụ:** GitHub Projects (chế độ Table hoặc Board view)  
+- **Công cụ:** GitHub Projects (chế độ Table và Board view)  
 - **Các cột chính:** Backlog → To-Do → In Progress → Review → Done  
 - **Các mốc (Milestones):**
   - MVP Release  
@@ -57,6 +57,7 @@ ReuseUni là ứng dụng di động hướng đến việc xây dựng cộng �
 
 Mỗi nhiệm vụ (task) được gắn với milestone tương ứng và chỉ định cho thành viên phụ trách để đảm bảo tiến độ rõ ràng và minh bạch.
 
+[Link dự án](https://github.com/orgs/maycongabietgi/projects/4)
 ---
 
 
