@@ -13,7 +13,6 @@ Dự án được phát triển theo mô hình **Scrum**, quản lý công việ
 3. [Mô hình kinh doanh (Business Canvas)](./Business-Canvas)
 4. [Tính năng MVP (MVP Features)](./MVP-Features)
 5. [Luồng người dùng (User Flows)](./User-Flows)
-6. [Tài liệu tham khảo (References)](./References)
 
 ---
 
