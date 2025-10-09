@@ -8,7 +8,7 @@ Dự án được phát triển theo mô hình **Scrum**, quản lý công việ
 
 ## Mục lục
 
-1. [Giới thiệu dự án (Project Overview)](./Home#Giới thiệu ngắn gọn)
+1. [Giới thiệu dự án (Project Overview)](./Home#gioi-thieu-ngan-gon)
 2. [Nghiên cứu thị trường (Market Research)](./Market-Research)
 3. [Mô hình kinh doanh (Business Canvas)](./Business-Canvas)
 4. [Tính năng MVP (MVP Features)](./MVP-Features)
