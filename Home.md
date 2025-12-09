@@ -37,7 +37,7 @@ ReuseUni là nền tảng di động nhằm xây dựng **cộng đồng sinh vi
 |-----------|--------|--------|
 | Phạm Gia Trí | Trưởng nhóm | [@tripham](https://github.com/MartinDawn) |
 | Trần Quang Huy | Thành viên | [@huytran](https://github.com/qh20166) |
-| Lê Tuấn Anh | Thành viên | [@anhtuan](https://github.com/IamAnh47) |
+| Phan Đình Tuấn Anh | Thành viên | [@anhtuan](https://github.com/IamAnh47) |
 | Trịnh Thị Anh Thư | Thành viên | [@thutrinh](https://github.com/ThuwTrinh) |
 
 > Nhóm làm việc theo quy trình **Scrum**, với **sprint hàng tuần**, review định kỳ, và cập nhật tiến độ qua **GitHub Projects**.
